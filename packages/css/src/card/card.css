@@ -104,8 +104,8 @@
     background-image: none;
     mask-image: var(--_hds-icons-arrow-right);
     background-color: var(--hds-colors-neutral-text-default);
-    width: 18px;
-    height: 22px;
+    width: 1.125rem;
+    height: 1.375rem;
     vertical-align: middle;
     border-bottom: none;
     margin-right: 10px;
