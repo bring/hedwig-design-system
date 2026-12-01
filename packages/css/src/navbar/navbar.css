@@ -18,14 +18,14 @@
 
   &, /* Default */
   &.hds-navbar--default {
-    --hds-navbar-height: calc(3.5rem + 56px);
+    --hds-navbar-height: calc(56px + 3.5rem);
   }
 
   &.hds-navbar--service {
-    --hds-navbar-height: calc(2.75rem + 44px);
+    --hds-navbar-height: calc(44px + 2.75rem);
 
     @media (--large) {
-      --hds-navbar-height: calc(3.5rem + 56px);
+      --hds-navbar-height: calc(56px + 3.5rem);
     }
   }
 
