@@ -1,0 +1,16 @@
+@import url("../_custom-media.css");
+
+/**
+ * Fixed spacing variables for where rem based spacing is not suitable
+ */
+:root {
+  --hds-spacing-fixed-20-24: 20px;
+  --hds-spacing-fixed-32-40: 32px;
+}
+
+@media (--large) {
+  :root {
+    --hds-spacing-fixed-20-24: 24px;
+    --hds-spacing-fixed-32-40: 40px;
+  }
+}

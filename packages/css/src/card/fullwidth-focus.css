@@ -1,4 +1,5 @@
 @import url("../spacing/spacing.css");
+@import url("../spacing/fixed-spacing.css");
 
 .hds-card {
   &.hds-card--full-width,
@@ -33,7 +34,7 @@
       /*  Responsivity: different card layouts and content/images sizes, while still displaying as much as the image as
 			 *  possible and trying to keep focus on the middle, .hds-card__media is displayed in particular ways on
 			 *  particular viewport widths, but always filling the available width (which below 800px is the full width of the
-			 *  card minus padding, and above 800px is only half the width of the card):
+			 *  card minus padding, and above 800px is only half the width of the card): 
 			 *
 			 **/
 
@@ -56,7 +57,7 @@
 
     .hds-card__body {
       .hds-card__centerbody {
-        margin: var(--hds-spacing-32-40);
+        margin: var(--hds-spacing-fixed-32-40);
       }
 
       .hds-card__body-header {
