@@ -1,5 +1,5 @@
 @import url("../spacing/spacing.css");
-@import url("../spacing/fixed-spacing.css");
+@import url("../spacing/spacing-px.css");
 
 .hds-card {
   &.hds-card--full-width,
@@ -57,7 +57,7 @@
 
     .hds-card__body {
       .hds-card__centerbody {
-        margin: var(--hds-spacing-fixed-32-40);
+        margin: var(--hds-spacing-px-32-40);
       }
 
       .hds-card__body-header {

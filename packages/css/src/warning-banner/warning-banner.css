@@ -1,6 +1,7 @@
 @import url("../_custom-media.css");
 @import url("../_icons.css");
 @import url("../spacing/spacing.css");
+@import url("../spacing/spacing-px.css");
 
 .hds-warning-banner {
   --hds-warning-banner-icon-dimension: var(--hds-spacing-24);
@@ -51,10 +52,17 @@
 
       &::after {
         content: "";
-        width: var(--hds-warning-banner-icon-dimension);
-        height: var(--hds-warning-banner-icon-dimension);
-        background-image: var(--_hds-icons-cheveron-down);
-        margin-left: var(--hds-spacing-16);
+        width: 1.5rem;
+        height: 1.5rem;
+        mask-image: var(--_hds-chevron-down);
+        mask-size:
+          0.9375rem 1.25rem,
+          contain;
+        mask-repeat: no-repeat;
+        mask-position: center;
+        background-image: none;
+        background-color: var(--hds-colors-warning-base-contrast-default);
+        margin-left: var(--hds-spacing-px-16);
         transform: rotate(180deg);
       }
     }
