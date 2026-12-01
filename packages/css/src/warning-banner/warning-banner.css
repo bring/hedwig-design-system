@@ -62,10 +62,6 @@
         mask-position: center;
         background-image: none;
         background-color: var(--hds-colors-warning-base-contrast-default);
-
-        /* width: var(--hds-warning-banner-icon-dimension);
-        height: var(--hds-warning-banner-icon-dimension); 
-        background-image: var(--_hds-icons-cheveron-down); */
         margin-left: var(--hds-spacing-px-16);
         transform: rotate(180deg);
       }
