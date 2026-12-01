@@ -6,12 +6,14 @@
 :root {
   --hds-spacing-px-16: 16px;
   --hds-spacing-px-20-24: 20px;
+  --hds-spacing-px-24-32: 24px;
   --hds-spacing-px-32-40: 32px;
 }
 
 @media (--large) {
   :root {
     --hds-spacing-px-20-24: 24px;
+    --hds-spacing-px-24-32: 32px;
     --hds-spacing-px-32-40: 40px;
   }
 }

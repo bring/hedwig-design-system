@@ -1,6 +1,7 @@
 @import url("../_logo.css");
 @import url("../_custom-media.css");
 @import url("../spacing/spacing.css");
+@import url("../spacing/spacing-px.css");
 
 .hds-navbar {
   position: relative;
@@ -13,18 +14,18 @@
   font-family: var(--hds-fonts-posten-sans-regular);
   text-align: left;
   -webkit-font-smoothing: antialiased;
-  padding: 0 var(--hds-spacing-24-32);
+  padding: 0 var(--hds-spacing-px-24-32);
 
   &, /* Default */
   &.hds-navbar--default {
-    --hds-navbar-height: 112px;
+    --hds-navbar-height: calc(3.5rem + 56px);
   }
 
   &.hds-navbar--service {
-    --hds-navbar-height: 88px;
+    --hds-navbar-height: calc(2.75rem + 44px);
 
     @media (--large) {
-      --hds-navbar-height: 112px;
+      --hds-navbar-height: calc(3.5rem + 56px);
     }
   }
 
