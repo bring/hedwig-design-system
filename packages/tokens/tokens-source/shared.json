@@ -444,7 +444,7 @@
   "shadow-default": {
     "$type": "shadow",
     "$value": {
-      "color": "#00000022",
+      "color": "rgba(0, 0, 0, 0.22)",
       "offsetX": "0px",
       "offsetY": "1px",
       "blur": "5px",
