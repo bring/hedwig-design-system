@@ -198,7 +198,7 @@
 
 .hds-card--slim,
 .hds-card--miniature {
-  max-width: 762px;
+  max-width: 47.625rem;
 
   .hds-card__centerbody {
     height: 100%;
