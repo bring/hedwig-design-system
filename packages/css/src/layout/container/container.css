@@ -5,7 +5,7 @@
   Keep container vertical padding in px
   Having it in rem decreases available space
   */
-  --hds-container-padding: 16px;
+  --hds-container-padding: var(--hds-spacing-16);
 
   display: block;
   margin-right: auto;
@@ -82,7 +82,7 @@
 
   /* 940px - max-width: 762px 36px gutters */
   @media (--large) {
-    --hds-container-padding: 32px;
+    --hds-container-padding: var(--hds-spacing-32);
 
     &.hds-container--mt {
       margin-top: var(--hds-spacing-48);
