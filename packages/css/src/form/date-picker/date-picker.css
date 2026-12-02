@@ -6,9 +6,6 @@
   --hds-date-picker-size: calc(
     var(--hds-line-height-body-title) + var(--hds-spacing-12) * 2 + var(--hds-spacing-4)
   );
-  --hds-date-picker-size-small: calc(
-    var(--hds-line-height-technical-title) + var(--hds-spacing-8) * 2 + var(--hds-spacing-2)
-  );
 
   .hds-input-group__input-wrapper {
     position: relative;
@@ -56,16 +53,8 @@
 }
 
 .hds-date-picker.hds-input-group--small {
+  --hds-date-picker-size: calc(
+    var(--hds-line-height-technical-title) + var(--hds-spacing-8) * 2 + var(--hds-spacing-2)
+  );
   --hds-date-picker-background-size: 1.25rem;
-
-  .hds-input-group__input-wrapper {
-    & .hds-date-picker__calendar-button {
-      height: var(--hds-date-picker-size-small);
-      width: var(--hds-date-picker-size-small);
-    }
-  }
-
-  .hds-input-group__input {
-    height: var(--hds-date-picker-size-small);
-  }
 }
