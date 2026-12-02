@@ -19,7 +19,7 @@ interface SpinnerPropsInner extends React.HTMLAttributes<HTMLDivElement> {
   /**
    * Delay before the spinner fades in
    *
-   * If set to `true`, a default delay of `800ms` will be applied.
+   * If set to `true`, a default delay of `1s` will be applied.
    *
    * @example
    * 0.8s
