@@ -84,6 +84,8 @@
   }
 
   .hds-navbar__item {
+    --hds-navbar-item-icon-size: var(--hds-spacing-32);
+
     color: inherit;
     background-color: transparent;
     text-decoration: none;
@@ -105,8 +107,8 @@
     }
 
     .hds-navbar__item-icon {
-      width: var(--hds-spacing-32);
-      height: var(--hds-spacing-32);
+      width: var(--hds-navbar-item-icon-size);
+      height: var(--hds-navbar-item-icon-size);
 
       > * {
         vertical-align: text-bottom;
@@ -137,13 +139,8 @@
     }
 
     @media (--before-large) {
-      .hds-navbar__item-icon {
-        width: var(--hds-spacing-24);
-        height: var(--hds-spacing-24);
-      }
-    }
+      --hds-navbar-item-icon-size: var(--hds-spacing-24);
 
-    @media (--before-large) {
       .hds-navbar__item-responsive-text {
         display: none;
       }
