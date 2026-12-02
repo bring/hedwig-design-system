@@ -480,7 +480,7 @@
   },
   "stroke-default": "1px",
   "stroke-thick": "2px",
-  "shadow-default": "0px 1px 5px 0px #00000022",
+  "shadow-default": "0px 1px 5px 0px rgba(0, 0, 0, 0.22)",
   "micro-animation": {
     "$type": "cubicBezier",
     "easing-in": "cubic-bezier(0.65, 0, 1, 0.1)",
