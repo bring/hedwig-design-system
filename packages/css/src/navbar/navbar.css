@@ -159,6 +159,7 @@
   .hds-navbar__logo {
     display: block;
     background-image: var(--_hds-logo-primary);
+    background-size: 100% 100%;
     width: var(--_hds-logo-primary-width);
     height: var(--_hds-logo-primary-height);
   }
@@ -205,6 +206,7 @@
       /* Mobile */
       margin-top: -6.5px;
       background-image: var(--_hds-logo-secondary);
+      background-size: 100% 100%;
       width: var(--_hds-logo-secondary-width);
       height: var(--_hds-logo-secondary-height);
 
@@ -212,7 +214,6 @@
       @media (--medium) {
         margin-top: 0;
         background-image: var(--_hds-logo-primary);
-        background-size: contain;
         width: calc(var(--_hds-logo-primary-width) / 1.3333);
         height: calc(var(--_hds-logo-primary-height) / 1.3333);
       }
