@@ -1,5 +1,6 @@
 import "@postenbring/hedwig-css";
 import { Accordion, Container, Link, LinkList, Navbar, Skeleton } from "@postenbring/hedwig-react";
+import { SearchIcon, GlobeIcon } from "./icons";
 
 function Example() {
   return (
@@ -11,8 +12,12 @@ function Example() {
         <Navbar.Navigation>
           <Navbar.LinkItem title="Link" href="https://www.posten.no/">
             English
+            <GlobeIcon />
           </Navbar.LinkItem>
-          <Navbar.ButtonItem title="Button">Search</Navbar.ButtonItem>
+          <Navbar.ButtonItem title="Button">
+            Search
+            <SearchIcon />
+          </Navbar.ButtonItem>
           <Navbar.ExpandableMenu>
             <Navbar.ExpandableMenuTrigger whenClosedText="Meny" whenOpenText="Close" />
             <Navbar.ExpandableMenuContent>
