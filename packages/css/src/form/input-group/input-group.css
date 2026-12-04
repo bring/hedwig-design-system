@@ -69,10 +69,10 @@
     Including the label, border and text color
   */
   &:has(
-      input.hds-input-group__input:disabled,
-      textarea.hds-input-group__input:disabled,
-      select.hds-input-group__input:disabled
-    ) {
+    input.hds-input-group__input:disabled,
+    textarea.hds-input-group__input:disabled,
+    select.hds-input-group__input:disabled
+  ) {
     opacity: var(--hds-opacity-50);
   }
 
