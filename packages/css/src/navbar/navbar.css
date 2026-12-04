@@ -106,12 +106,14 @@
       color: var(--hds-colors-text-subtle);
     }
 
+    svg,
     .hds-navbar__item-icon {
       width: var(--hds-navbar-item-icon-size);
       height: var(--hds-navbar-item-icon-size);
+      vertical-align: baseline;
 
       > * {
-        vertical-align: text-bottom;
+        vertical-align: baseline;
       }
     }
 
