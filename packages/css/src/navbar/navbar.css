@@ -1,6 +1,7 @@
 @import url("../_logo.css");
 @import url("../_custom-media.css");
 @import url("../spacing/spacing.css");
+@import url("../spacing/spacing-px.css");
 
 .hds-navbar {
   position: relative;
@@ -13,18 +14,18 @@
   font-family: var(--hds-fonts-posten-sans-regular);
   text-align: left;
   -webkit-font-smoothing: antialiased;
-  padding: 0 var(--hds-spacing-24-32);
+  padding: 0 var(--hds-spacing-px-24-32);
 
   &, /* Default */
   &.hds-navbar--default {
-    --hds-navbar-height: 112px;
+    --hds-navbar-height: calc(56px + 3.5rem);
   }
 
   &.hds-navbar--service {
-    --hds-navbar-height: 88px;
+    --hds-navbar-height: calc(44px + 2.75rem);
 
     @media (--large) {
-      --hds-navbar-height: 112px;
+      --hds-navbar-height: calc(56px + 3.5rem);
     }
   }
 
@@ -83,6 +84,8 @@
   }
 
   .hds-navbar__item {
+    --hds-navbar-item-icon-size: var(--hds-spacing-32);
+
     color: inherit;
     background-color: transparent;
     text-decoration: none;
@@ -103,12 +106,14 @@
       color: var(--hds-colors-text-subtle);
     }
 
+    svg,
     .hds-navbar__item-icon {
-      width: var(--hds-spacing-32);
-      height: var(--hds-spacing-32);
+      width: var(--hds-navbar-item-icon-size);
+      height: var(--hds-navbar-item-icon-size);
+      vertical-align: baseline;
 
       > * {
-        vertical-align: text-bottom;
+        vertical-align: baseline;
       }
     }
 
@@ -136,13 +141,8 @@
     }
 
     @media (--before-large) {
-      .hds-navbar__item-icon {
-        width: var(--hds-spacing-24);
-        height: var(--hds-spacing-24);
-      }
-    }
+      --hds-navbar-item-icon-size: var(--hds-spacing-24);
 
-    @media (--before-large) {
       .hds-navbar__item-responsive-text {
         display: none;
       }
@@ -158,6 +158,7 @@
   .hds-navbar__logo {
     display: block;
     background-image: var(--_hds-logo-primary);
+    background-size: 100% 100%;
     width: var(--_hds-logo-primary-width);
     height: var(--_hds-logo-primary-height);
   }
@@ -204,6 +205,7 @@
       /* Mobile */
       margin-top: -6.5px;
       background-image: var(--_hds-logo-secondary);
+      background-size: 100% 100%;
       width: var(--_hds-logo-secondary-width);
       height: var(--_hds-logo-secondary-height);
 
@@ -211,7 +213,6 @@
       @media (--medium) {
         margin-top: 0;
         background-image: var(--_hds-logo-primary);
-        background-size: contain;
         width: calc(var(--_hds-logo-primary-width) / 1.3333);
         height: calc(var(--_hds-logo-primary-height) / 1.3333);
       }
