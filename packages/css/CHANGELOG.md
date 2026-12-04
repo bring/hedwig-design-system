@@ -1,5 +1,13 @@
 # @postenbring/hedwig-css
 
+## 4.7.1
+
+### Patch Changes
+
+- d6cbcea: Increase the default `Spinner` delay from 800ms to 1s
+- Updated dependencies [1800ab4]
+  - @postenbring/hedwig-tokens@3.4.0
+
 ## 4.7.0
 
 ### Minor Changes

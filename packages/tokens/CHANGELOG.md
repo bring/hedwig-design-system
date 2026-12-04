@@ -1,5 +1,13 @@
 # @postenbring/hedwig-tokens
 
+## 3.4.0
+
+### Minor Changes
+
+- 1800ab4: Fix `shadow-default` colour opacity to match Figma. The colour was `#00000022` (hex alpha `0x22` ≈ 13% opacity), but Figma specifies 22% opacity. It is now `rgba(0, 0, 0, 0.22)`.
+
+  Elements using `--hds-shadow-default` (e.g. `Box`) will render a slightly darker shadow.
+
 ## 3.3.0
 
 ### Minor Changes
