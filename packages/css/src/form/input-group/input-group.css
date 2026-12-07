@@ -8,7 +8,7 @@
   --hds-input-padding: var(--hds-spacing-16);
   --hds-input-typography: var(--hds-typography-body);
   --hds-input-label-typography: var(--hds-typography-body-title);
-  --hds-input-label-icon-size: var(--hds-spacing-24);
+  --hds-input-icon-size: var(--hds-spacing-24);
   --hds-input-label-margin-top: var(--hds-spacing-2);
 
   /* Size: Small */
@@ -19,7 +19,7 @@
     --hds-input-padding: var(--hds-spacing-8);
     --hds-input-typography: var(--hds-typography-technical);
     --hds-input-label-typography: var(--hds-typography-technical-title);
-    --hds-input-label-icon-size: var(--hds-spacing-20);
+    --hds-input-icon-size: var(--hds-spacing-20);
     --hds-input-label-margin-top: calc(var(--hds-spacing-2) / 4);
 
     & .hds-input-group__input-wrapper:focus-within {
@@ -84,8 +84,8 @@
       content: "";
       display: inline-block;
       margin-top: var(--hds-input-label-margin-top);
-      width: var(--hds-input-label-icon-size);
-      height: var(--hds-input-label-icon-size);
+      width: var(--hds-input-icon-size);
+      height: var(--hds-input-icon-size);
       background-color: var(--hds-colors-neutral-text-default);
       mask-image: var(--_hds-lock);
     }

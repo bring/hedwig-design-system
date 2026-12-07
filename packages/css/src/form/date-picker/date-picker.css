@@ -2,8 +2,6 @@
 @import url("../input-group/input-group.css");
 
 .hds-date-picker {
-  --hds-date-picker-background-size: var(--hds-spacing-24);
-
   .hds-input-group__input-wrapper {
     position: relative;
 
@@ -18,7 +16,7 @@
       width: var(--hds-input-height);
       background-color: var(--hds-ui-colors-dark-grey);
       mask-image: var(--_hds-icons-date);
-      mask-size: var(--hds-date-picker-background-size);
+      mask-size: var(--hds-input-icon-size);
       mask-position: 50% 50%;
       mask-repeat: no-repeat;
       position: absolute;
@@ -47,8 +45,4 @@
       display: none;
     }
   }
-}
-
-.hds-date-picker.hds-input-group--small {
-  --hds-date-picker-background-size: var(--hds-spacing-20);
 }
