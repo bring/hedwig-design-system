@@ -1,5 +1,13 @@
 # @postenbring/hedwig-react
 
+## 4.7.1
+
+### Patch Changes
+
+- d6cbcea: Increase the default `Spinner` delay from 800ms to 1s
+- Updated dependencies [d6cbcea]
+  - @postenbring/hedwig-css@4.7.1
+
 ## 4.7.0
 
 ### Minor Changes
