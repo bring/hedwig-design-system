@@ -21,6 +21,13 @@
     --hds-input-label-typography: var(--hds-typography-technical-title);
     --hds-input-label-icon-size: var(--hds-spacing-20);
     --hds-input-label-margin-top: calc(var(--hds-spacing-2) / 4);
+
+    & .hds-input-group__input-wrapper:focus-within {
+      --hds-input-height: calc(
+        var(--hds-line-height-technical-title) + var(--hds-spacing-8) * 2 + var(--hds-spacing-2) -
+          var(--hds-stroke-thick)
+      );
+    }
   }
 
   display: flex;
@@ -98,11 +105,15 @@
 
     /* State: Focus */
     &:focus-within {
+      --hds-input-height: calc(
+        var(--hds-line-height-body-title) + var(--hds-spacing-12) * 2 + var(--hds-spacing-4) -
+          var(--hds-stroke-thick)
+      );
+
       border: var(--hds-stroke-thick) solid var(--hds-colors-border-default);
 
       /* Since the border size increases when focused, we offset the added height by decreasing the input height and padding */
       & .hds-input-group__input {
-        height: calc(var(--hds-input-height) - var(--hds-stroke-thick));
         padding: calc(var(--hds-input-padding) - var(--hds-stroke-default));
       }
     }
