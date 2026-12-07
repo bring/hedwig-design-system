@@ -105,6 +105,7 @@
 
     /* State: Focus */
     &:focus-within {
+      --_hds-input-group-focus-border-color: var(--hds-colors-border-default);
       --hds-input-height: calc(
         var(--hds-line-height-body-title) + var(--hds-spacing-12) * 2 + var(--hds-spacing-4) -
           var(--hds-stroke-thick)
@@ -112,8 +113,14 @@
 
       border: var(--hds-stroke-thick) solid var(--hds-colors-border-default);
 
+      &:has(textarea:focus) {
+        border-width: var(--hds-stroke-default);
+        box-shadow: inset 0 0 0 calc(var(--hds-stroke-thick) - var(--hds-stroke-default))
+          var(--_hds-input-group-focus-border-color);
+      }
+
       /* Since the border size increases when focused, we offset the added height by decreasing the input height and padding */
-      & .hds-input-group__input {
+      & .hds-input-group__input:not(textarea) {
         padding: calc(var(--hds-input-padding) - var(--hds-stroke-default));
       }
     }
@@ -156,6 +163,8 @@
 
     &:focus-within {
       border-color: var(--hds-colors-border-strong);
+
+      --_hds-input-group-focus-border-color: var(--hds-colors-border-strong);
     }
   }
 }
