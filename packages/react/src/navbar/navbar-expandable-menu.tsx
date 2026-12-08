@@ -60,8 +60,10 @@ NavbarExpandableMenu.displayName = "NavbarExpandableMenu";
 /**
  * Trigger
  */
-export interface NavbarExpandableMenuTriggerProps
-  extends Omit<React.HTMLAttributes<HTMLButtonElement>, "children"> {
+export interface NavbarExpandableMenuTriggerProps extends Omit<
+  React.HTMLAttributes<HTMLButtonElement>,
+  "children"
+> {
   whenClosedText: React.ReactNode;
   whenClosedHelperTitle?: string;
 
@@ -118,7 +120,7 @@ export const NavbarExpandableMenuTrigger = forwardRef<
             {whenClosedText}
           </span>
         </span>
-        <span style={{ width: 32, height: 32 }}>{open ? <CloseIcon /> : <MenuIcon />}</span>
+        <span className="hds-navbar__item-icon">{open ? <CloseIcon /> : <MenuIcon />}</span>
       </button>
     );
   },
