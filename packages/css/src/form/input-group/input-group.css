@@ -2,37 +2,26 @@
 
 .hds-input-group {
   --hds-input-group-background-color: var(--hds-colors-neutral-surface-default);
+  --hds-input-height: calc(
+    var(--hds-line-height-body-title) + var(--hds-spacing-12) * 2 + var(--hds-spacing-4)
+  );
+  --hds-input-padding: var(--hds-spacing-16);
+  --hds-input-typography: var(--hds-typography-body);
+  --hds-input-label-typography: var(--hds-typography-body-title);
+  --hds-input-icon-size: var(--hds-spacing-24);
+  --hds-input-label-margin-top: var(--hds-spacing-2);
+  --_hds-input-group-focus-border-color: transparent;
 
   /* Size: Small */
   &.hds-input-group--small {
-    & .hds-input-group__label {
-      font: var(--hds-typography-technical-title);
-    }
-
-    /* 🔒 Modify Lock icon for small read-only inputs */
-    &:has(
-        input.hds-input-group__input:read-only:not(:disabled),
-        textarea.hds-input-group__input:read-only:not(:disabled)
-      )
-      .hds-input-group__label::before {
-      width: var(--hds-spacing-20);
-      height: var(--hds-spacing-20);
-      margin-top: 0.5px;
-    }
-
-    & .hds-input-group__input-wrapper:focus-within .hds-input-group__input {
-      /* Since the border size increases when focused, we offset the added height by decreasing the input height and padding */
-      height: calc(
-        (var(--hds-spacing-12) - var(--hds-stroke-thick)) * 2 +
-          var(--hds-line-height-technical-min) - var(--hds-stroke-thick)
-      );
-      padding: calc(var(--hds-spacing-8) - var(--hds-stroke-default));
-    }
-
-    & .hds-input-group__input {
-      font: var(--hds-typography-technical);
-      padding: var(--hds-spacing-8);
-    }
+    --hds-input-height: calc(
+      var(--hds-line-height-technical-title) + var(--hds-spacing-8) * 2 + var(--hds-spacing-2)
+    );
+    --hds-input-padding: var(--hds-spacing-8);
+    --hds-input-typography: var(--hds-typography-technical);
+    --hds-input-label-typography: var(--hds-typography-technical-title);
+    --hds-input-icon-size: var(--hds-spacing-20);
+    --hds-input-label-margin-top: calc(var(--hds-spacing-2) / 4);
   }
 
   display: flex;
@@ -53,11 +42,13 @@
       input.hds-input-group__input:read-only,
       textarea.hds-input-group__input:read-only):focus-within {
       border-color: var(--hds-colors-error-border-strong);
+
+      --_hds-input-group-focus-border-color: var(--hds-colors-error-border-strong);
     }
   }
 
   & .hds-input-group__label {
-    font: var(--hds-typography-body-title);
+    font: var(--hds-input-label-typography);
 
     &:empty {
       display: none;
@@ -69,10 +60,10 @@
     Including the label, border and text color
   */
   &:has(
-      input.hds-input-group__input:disabled,
-      textarea.hds-input-group__input:disabled,
-      select.hds-input-group__input:disabled
-    ) {
+    input.hds-input-group__input:disabled,
+    textarea.hds-input-group__input:disabled,
+    select.hds-input-group__input:disabled
+  ) {
     opacity: var(--hds-opacity-50);
   }
 
@@ -88,11 +79,12 @@
     &::before {
       content: "";
       display: inline-block;
-      margin-top: calc(var(--hds-spacing-4) / 2);
-      width: var(--hds-spacing-24);
-      height: var(--hds-spacing-24);
+      margin-top: var(--hds-input-label-margin-top);
+      width: var(--hds-input-icon-size);
+      height: var(--hds-input-icon-size);
       background-color: var(--hds-colors-neutral-text-default);
       mask-image: var(--_hds-lock);
+      mask-size: var(--hds-input-icon-size);
     }
   }
 
@@ -101,6 +93,7 @@
     display: flex;
     flex-flow: row nowrap;
     width: 100%;
+    position: relative;
     border: var(--hds-stroke-default) solid var(--hds-colors-neutral-border-strong);
     border-radius: var(--hds-border-radius-8);
     transition-duration: var(--hds-micro-animation-duration-quick);
@@ -108,18 +101,22 @@
     transition-property: border-color;
     box-sizing: border-box;
 
+    /* This contains the inner border for when the input field is in focus */
+    &::after {
+      content: "";
+      position: absolute;
+      inset: calc(0px - var(--hds-stroke-default));
+      border: var(--hds-stroke-thick) solid var(--_hds-input-group-focus-border-color);
+      border-radius: inherit;
+      pointer-events: none;
+      z-index: 1;
+      transition: border-color var(--hds-micro-animation-duration-quick)
+        var(--hds-micro-animation-easing-normal);
+    }
+
     /* State: Focus */
     &:focus-within {
-      border: var(--hds-stroke-thick) solid var(--hds-colors-border-default);
-
-      /* Since the border size increases when focused, we offset the added height by decreasing the input height and padding */
-      & .hds-input-group__input {
-        height: calc(
-          var(--hds-spacing-16) * 2 + var(--hds-line-height-body-small-min) -
-            var(--hds-stroke-thick)
-        );
-        padding: calc(var(--hds-spacing-16) - var(--hds-stroke-default));
-      }
+      --_hds-input-group-focus-border-color: var(--hds-colors-border-default);
     }
 
     /* State: Read only */
@@ -135,8 +132,8 @@
   & .hds-input-group__input {
     color: var(--hds-colors-neutral-text-default);
     width: 100%;
-    padding: var(--hds-spacing-16);
-    font: var(--hds-typography-body);
+    padding: var(--hds-input-padding);
+    font: var(--hds-input-typography);
     line-height: normal;
     border: 0;
     background: transparent;
@@ -159,7 +156,7 @@
     border-color: var(--hds-colors-border-strong);
 
     &:focus-within {
-      border-color: var(--hds-colors-border-strong);
+      --_hds-input-group-focus-border-color: var(--hds-colors-border-strong);
     }
   }
 }

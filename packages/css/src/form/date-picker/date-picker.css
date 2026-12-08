@@ -2,11 +2,6 @@
 @import url("../input-group/input-group.css");
 
 .hds-date-picker {
-  --hds-date-picker-background-size: 1.5rem;
-  --hds-date-picker-size: calc(
-    var(--hds-line-height-body-title) + var(--hds-spacing-12) * 2 + var(--hds-spacing-4)
-  );
-
   .hds-input-group__input-wrapper {
     position: relative;
 
@@ -17,11 +12,11 @@
         display: block;
       }
 
-      height: var(--hds-date-picker-size);
-      width: var(--hds-date-picker-size);
+      height: var(--hds-input-height);
+      width: var(--hds-input-height);
       background-color: var(--hds-ui-colors-dark-grey);
       mask-image: var(--_hds-icons-date);
-      mask-size: var(--hds-date-picker-background-size);
+      mask-size: var(--hds-input-icon-size);
       mask-position: 50% 50%;
       mask-repeat: no-repeat;
       position: absolute;
@@ -39,8 +34,8 @@
   }
 
   .hds-input-group__input {
-    padding-right: calc(var(--hds-date-picker-background-size) + var(--hds-spacing-16));
-    height: var(--hds-date-picker-size);
+    padding-right: calc(var(--hds-input-height) + var(--hds-spacing-16));
+    height: var(--hds-input-height);
 
     &:not(:disabled) {
       cursor: text;
@@ -50,11 +45,4 @@
       display: none;
     }
   }
-}
-
-.hds-date-picker.hds-input-group--small {
-  --hds-date-picker-size: calc(
-    var(--hds-line-height-technical-title) + var(--hds-spacing-8) * 2 + var(--hds-spacing-2)
-  );
-  --hds-date-picker-background-size: 1.25rem;
 }
