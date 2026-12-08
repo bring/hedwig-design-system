@@ -10,6 +10,7 @@
   --hds-input-label-typography: var(--hds-typography-body-title);
   --hds-input-icon-size: var(--hds-spacing-24);
   --hds-input-label-margin-top: var(--hds-spacing-2);
+  --_hds-input-group-focus-border-color: transparent;
 
   /* Size: Small */
   &.hds-input-group--small {
@@ -100,11 +101,12 @@
     transition-property: border-color;
     box-sizing: border-box;
 
+    /* This contains the inner border for when the input field is in focus */
     &::after {
       content: "";
       position: absolute;
       inset: calc(0px - var(--hds-stroke-default));
-      border: var(--hds-stroke-thick) solid transparent;
+      border: var(--hds-stroke-thick) solid var(--_hds-input-group-focus-border-color);
       border-radius: inherit;
       pointer-events: none;
       z-index: 1;
@@ -115,12 +117,6 @@
     /* State: Focus */
     &:focus-within {
       --_hds-input-group-focus-border-color: var(--hds-colors-border-default);
-
-      border-color: var(--hds-colors-border-default);
-
-      &::after {
-        border-color: var(--_hds-input-group-focus-border-color);
-      }
     }
 
     /* State: Read only */
@@ -160,8 +156,6 @@
     border-color: var(--hds-colors-border-strong);
 
     &:focus-within {
-      border-color: var(--hds-colors-border-strong);
-
       --_hds-input-group-focus-border-color: var(--hds-colors-border-strong);
     }
   }
