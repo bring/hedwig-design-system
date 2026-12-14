@@ -9,6 +9,7 @@
       position: absolute;
       width: var(--hds-input-icon-size);
       height: var(--hds-input-icon-size);
+      pointer-events: none;
       top: var(--hds-input-padding);
       right: var(--hds-input-padding);
       mask-image: var(--_hds-icons-cheveron-down);
