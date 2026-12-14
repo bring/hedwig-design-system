@@ -3,10 +3,17 @@
 
 .hds-select {
   .hds-input-group__input-wrapper {
-    background-image: var(--_hds-icons-cheveron-down);
-    background-size: var(--hds-input-icon-size);
-    background-position: calc(100% - var(--hds-spacing-16)) 50%;
-    background-repeat: no-repeat;
+    /* Using ::before since ::after is taken */
+    &::before {
+      content: "";
+      position: absolute;
+      width: var(--hds-input-icon-size);
+      height: var(--hds-input-icon-size);
+      top: var(--hds-input-padding);
+      right: var(--hds-input-padding);
+      mask-image: var(--_hds-icons-cheveron-down);
+      background-color: var(--hds-colors-neutral-text-default);
+    }
   }
 
   .hds-input-group__input {
