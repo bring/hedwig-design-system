@@ -10,7 +10,8 @@
       width: var(--hds-input-icon-size);
       height: var(--hds-input-icon-size);
       pointer-events: none;
-      top: var(--hds-input-padding);
+      top: 50%;
+      transform: translateY(-50%);
       right: var(--hds-input-padding);
       mask-image: var(--_hds-icons-cheveron-down);
       background-color: var(--hds-colors-neutral-text-default);
