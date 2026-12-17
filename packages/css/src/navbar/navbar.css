@@ -84,7 +84,7 @@
   }
 
   .hds-navbar__item {
-    --hds-navbar-item-icon-size: var(--hds-spacing-32);
+    --hds-navbar-item-icon-size: var(--hds-spacing-24);
 
     color: inherit;
     background-color: transparent;
