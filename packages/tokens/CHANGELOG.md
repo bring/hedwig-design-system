@@ -1,5 +1,11 @@
 # @postenbring/hedwig-tokens
 
+## 4.0.0
+
+### Major Changes
+
+- 37d9ec5: convert from px to rem on font-sizes
+
 ## 3.4.0
 
 ### Minor Changes
