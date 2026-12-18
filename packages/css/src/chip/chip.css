@@ -8,6 +8,8 @@
  */
 
 .hds-chip {
+  --hds-chip-icon-size: 1.25rem;
+
   -webkit-font-smoothing: antialiased;
   box-sizing: border-box;
   position: relative;
@@ -143,8 +145,8 @@
     position: relative;
     flex-shrink: 0;
     box-sizing: border-box;
-    height: 20px;
-    width: 20px;
+    height: var(--hds-chip-icon-size);
+    width: var(--hds-chip-icon-size);
     border: 2px solid var(--hds-colors-base-default);
     border-radius: var(--hds-border-radius-4);
     transition: inherit;
@@ -208,8 +210,8 @@
     display: flex;
 
     & > svg {
-      height: 20px;
-      width: 20px;
+      height: var(--hds-chip-icon-size);
+      width: var(--hds-chip-icon-size);
     }
   }
 
@@ -218,8 +220,8 @@
    */
   .hds-chip__remove {
     flex-shrink: 0;
-    height: 20px;
-    width: 20px;
+    height: var(--hds-chip-icon-size);
+    width: var(--hds-chip-icon-size);
     background-color: currentcolor;
     mask-image: var(--_hds-icons-times);
     mask-size: contain;
