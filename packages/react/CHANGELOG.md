@@ -1,5 +1,18 @@
 # @postenbring/hedwig-react
 
+## 5.0.0
+
+### Major Changes
+
+- 76d153c: Remove Blockquote component
+
+### Patch Changes
+
+- Updated dependencies [18e95f1]
+- Updated dependencies [76d153c]
+- Updated dependencies [37d9ec5]
+  - @postenbring/hedwig-css@5.0.0
+
 ## 4.7.1
 
 ### Patch Changes

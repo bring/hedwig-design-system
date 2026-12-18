@@ -1,5 +1,18 @@
 # @postenbring/hedwig-css
 
+## 5.0.0
+
+### Major Changes
+
+- 76d153c: Remove Blockquote component
+- 37d9ec5: convert from px to rem on font-sizes
+
+### Patch Changes
+
+- 18e95f1: Refactor chip icon size to use rem
+- Updated dependencies [37d9ec5]
+  - @postenbring/hedwig-tokens@4.0.0
+
 ## 4.7.1
 
 ### Patch Changes
