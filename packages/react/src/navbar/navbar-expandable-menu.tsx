@@ -120,7 +120,9 @@ export const NavbarExpandableMenuTrigger = forwardRef<
             {whenClosedText}
           </span>
         </span>
-        <span className="hds-navbar__item-icon">{open ? <CloseIcon /> : <MenuIcon />}</span>
+        <span aria-hidden="true" className="hds-navbar__item-icon">
+          {open ? <CloseIcon /> : <MenuIcon />}
+        </span>
       </button>
     );
   },
