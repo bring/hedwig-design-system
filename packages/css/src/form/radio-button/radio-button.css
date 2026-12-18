@@ -1,6 +1,6 @@
 .hds-radio-button {
-  --checkmark-width: 24px;
-  --checkmark-margin: 2px;
+  --checkmark-width: 1.5rem;
+  --checkmark-margin: 0.125rem;
 
   display: block;
   padding: 0 0 0
@@ -69,10 +69,11 @@
     content: "";
     position: absolute;
     display: none;
-    top: 5px;
-    left: 5px;
-    width: 10px;
-    height: 10px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 0.625rem;
+    height: 0.625rem;
     border-radius: 50%;
     background: var(--hds-colors-base-contrast-default);
   }

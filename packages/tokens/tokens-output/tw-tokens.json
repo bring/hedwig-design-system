@@ -1,97 +1,97 @@
 {
   "font-size": {
     "$type": "dimension",
-    "posten-h1-display": "clamp(40px,calc(40px + (72 - 40) * ((100vw - 300px) / (1200 - 300))),72px)",
-    "posten-h1-display-min": "40px",
-    "posten-h1-display-max": "72px",
-    "posten-h1": "clamp(32px,calc(32px + (48 - 32) * ((100vw - 300px) / (1200 - 300))),48px)",
-    "posten-h1-min": "32px",
-    "posten-h1-max": "48px",
-    "posten-h2": "clamp(28px,calc(28px + (32 - 28) * ((100vw - 300px) / (1200 - 300))),32px)",
-    "posten-h2-min": "28px",
-    "posten-h2-max": "32px",
-    "bring-h1-display": "clamp(40px,calc(40px + (72 - 40) * ((100vw - 300px) / (1200 - 300))),72px)",
-    "bring-h1-display-min": "40px",
-    "bring-h1-display-max": "72px",
-    "bring-h1": "clamp(32px,calc(32px + (48 - 32) * ((100vw - 300px) / (1200 - 300))),48px)",
-    "bring-h1-min": "32px",
-    "bring-h1-max": "48px",
-    "bring-h2": "clamp(28px,calc(28px + (32 - 28) * ((100vw - 300px) / (1200 - 300))),32px)",
-    "bring-h2-min": "28px",
-    "bring-h2-max": "32px",
-    "h3": "clamp(22px,calc(22px + (24 - 22) * ((100vw - 300px) / (1200 - 300))),24px)",
-    "h3-min": "22px",
-    "h3-max": "24px",
-    "h3-title": "clamp(22px,calc(22px + (24 - 22) * ((100vw - 300px) / (1200 - 300))),24px)",
-    "h3-title-min": "22px",
-    "h3-title-max": "24px",
-    "body": "clamp(18px,calc(18px + (20 - 18) * ((100vw - 300px) / (1200 - 300))),20px)",
-    "body-min": "18px",
-    "body-max": "20px",
-    "body-title": "clamp(18px,calc(18px + (20 - 18) * ((100vw - 300px) / (1200 - 300))),20px)",
-    "body-title-min": "18px",
-    "body-title-max": "20px",
-    "body-small": "clamp(16px,calc(16px + (18 - 16) * ((100vw - 300px) / (1200 - 300))),18px)",
-    "body-small-min": "16px",
-    "body-small-max": "18px",
-    "body-small-title": "clamp(16px,calc(16px + (18 - 16) * ((100vw - 300px) / (1200 - 300))),18px)",
-    "body-small-title-min": "16px",
-    "body-small-title-max": "18px",
-    "technical": "clamp(14px,calc(14px + (16 - 14) * ((100vw - 300px) / (1200 - 300))),16px)",
-    "technical-min": "14px",
-    "technical-max": "16px",
-    "technical-title": "clamp(14px,calc(14px + (16 - 14) * ((100vw - 300px) / (1200 - 300))),16px)",
-    "technical-title-min": "14px",
-    "technical-title-max": "16px",
-    "caption": "13px",
-    "caption-title": "13px"
+    "posten-h1-display": "clamp(2.5rem,calc(2.5rem + (72 - 40) * ((100vw - 300px) / (1200 - 300))),4.5rem)",
+    "posten-h1-display-min": "2.5rem",
+    "posten-h1-display-max": "4.5rem",
+    "posten-h1": "clamp(2rem,calc(2rem + (48 - 32) * ((100vw - 300px) / (1200 - 300))),3rem)",
+    "posten-h1-min": "2rem",
+    "posten-h1-max": "3rem",
+    "posten-h2": "clamp(1.75rem,calc(1.75rem + (32 - 28) * ((100vw - 300px) / (1200 - 300))),2rem)",
+    "posten-h2-min": "1.75rem",
+    "posten-h2-max": "2rem",
+    "bring-h1-display": "clamp(2.5rem,calc(2.5rem + (72 - 40) * ((100vw - 300px) / (1200 - 300))),4.5rem)",
+    "bring-h1-display-min": "2.5rem",
+    "bring-h1-display-max": "4.5rem",
+    "bring-h1": "clamp(2rem,calc(2rem + (48 - 32) * ((100vw - 300px) / (1200 - 300))),3rem)",
+    "bring-h1-min": "2rem",
+    "bring-h1-max": "3rem",
+    "bring-h2": "clamp(1.75rem,calc(1.75rem + (32 - 28) * ((100vw - 300px) / (1200 - 300))),2rem)",
+    "bring-h2-min": "1.75rem",
+    "bring-h2-max": "2rem",
+    "h3": "clamp(1.375rem,calc(1.375rem + (24 - 22) * ((100vw - 300px) / (1200 - 300))),1.5rem)",
+    "h3-min": "1.375rem",
+    "h3-max": "1.5rem",
+    "h3-title": "clamp(1.375rem,calc(1.375rem + (24 - 22) * ((100vw - 300px) / (1200 - 300))),1.5rem)",
+    "h3-title-min": "1.375rem",
+    "h3-title-max": "1.5rem",
+    "body": "clamp(1.125rem,calc(1.125rem + (20 - 18) * ((100vw - 300px) / (1200 - 300))),1.25rem)",
+    "body-min": "1.125rem",
+    "body-max": "1.25rem",
+    "body-title": "clamp(1.125rem,calc(1.125rem + (20 - 18) * ((100vw - 300px) / (1200 - 300))),1.25rem)",
+    "body-title-min": "1.125rem",
+    "body-title-max": "1.25rem",
+    "body-small": "clamp(1rem,calc(1rem + (18 - 16) * ((100vw - 300px) / (1200 - 300))),1.125rem)",
+    "body-small-min": "1rem",
+    "body-small-max": "1.125rem",
+    "body-small-title": "clamp(1rem,calc(1rem + (18 - 16) * ((100vw - 300px) / (1200 - 300))),1.125rem)",
+    "body-small-title-min": "1rem",
+    "body-small-title-max": "1.125rem",
+    "technical": "clamp(0.875rem,calc(0.875rem + (16 - 14) * ((100vw - 300px) / (1200 - 300))),1rem)",
+    "technical-min": "0.875rem",
+    "technical-max": "1rem",
+    "technical-title": "clamp(0.875rem,calc(0.875rem + (16 - 14) * ((100vw - 300px) / (1200 - 300))),1rem)",
+    "technical-title-min": "0.875rem",
+    "technical-title-max": "1rem",
+    "caption": "0.8125rem",
+    "caption-title": "0.8125rem"
   },
   "line-height": {
     "$type": "dimension",
-    "posten-h1-display": "clamp(56px,calc(56px + (80 - 56) * ((100vw - 300px) / (1200 - 300))),80px)",
-    "posten-h1-display-min": "56px",
-    "posten-h1-display-max": "80px",
-    "posten-h1": "clamp(40px,calc(40px + (56 - 40) * ((100vw - 300px) / (1200 - 300))),56px)",
-    "posten-h1-min": "40px",
-    "posten-h1-max": "56px",
-    "posten-h2": "clamp(36px,calc(36px + (40 - 36) * ((100vw - 300px) / (1200 - 300))),40px)",
-    "posten-h2-min": "36px",
-    "posten-h2-max": "40px",
-    "bring-h1-display": "clamp(56px,calc(56px + (80 - 56) * ((100vw - 300px) / (1200 - 300))),80px)",
-    "bring-h1-display-min": "56px",
-    "bring-h1-display-max": "80px",
-    "bring-h1": "clamp(40px,calc(40px + (56 - 40) * ((100vw - 300px) / (1200 - 300))),56px)",
-    "bring-h1-min": "40px",
-    "bring-h1-max": "56px",
-    "bring-h2": "clamp(36px,calc(36px + (40 - 36) * ((100vw - 300px) / (1200 - 300))),40px)",
-    "bring-h2-min": "36px",
-    "bring-h2-max": "40px",
-    "h3": "clamp(28px,calc(28px + (32 - 28) * ((100vw - 300px) / (1200 - 300))),32px)",
-    "h3-min": "28px",
-    "h3-max": "32px",
-    "h3-title": "clamp(28px,calc(28px + (32 - 28) * ((100vw - 300px) / (1200 - 300))),32px)",
-    "h3-title-min": "28px",
-    "h3-title-max": "32px",
-    "body": "clamp(26px,calc(26px + (28 - 26) * ((100vw - 300px) / (1200 - 300))),28px)",
-    "body-min": "26px",
-    "body-max": "28px",
-    "body-title": "clamp(26px,calc(26px + (28 - 26) * ((100vw - 300px) / (1200 - 300))),28px)",
-    "body-title-min": "26px",
-    "body-title-max": "28px",
-    "body-small": "clamp(24px,calc(24px + (26 - 24) * ((100vw - 300px) / (1200 - 300))),26px)",
-    "body-small-min": "24px",
-    "body-small-max": "26px",
-    "body-small-title": "clamp(24px,calc(24px + (26 - 24) * ((100vw - 300px) / (1200 - 300))),26px)",
-    "body-small-title-min": "24px",
-    "body-small-title-max": "26px",
-    "technical": "clamp(22px,calc(22px + (24 - 22) * ((100vw - 300px) / (1200 - 300))),24px)",
-    "technical-min": "22px",
-    "technical-max": "24px",
-    "technical-title": "clamp(22px,calc(22px + (24 - 22) * ((100vw - 300px) / (1200 - 300))),24px)",
-    "technical-title-min": "22px",
-    "technical-title-max": "24px",
-    "caption": "18px",
-    "caption-title": "18px"
+    "posten-h1-display": "clamp(3.5rem,calc(3.5rem + (79.92 - 56) * ((100vw - 300px) / (1200 - 300))),4.995rem)",
+    "posten-h1-display-min": "1.4",
+    "posten-h1-display-max": "1.11",
+    "posten-h1": "clamp(2.5rem,calc(2.5rem + (56.16 - 40) * ((100vw - 300px) / (1200 - 300))),3.51rem)",
+    "posten-h1-min": "1.25",
+    "posten-h1-max": "1.17",
+    "posten-h2": "clamp(2.2575rem,calc(2.2575rem + (40 - 36.12) * ((100vw - 300px) / (1200 - 300))),2.5rem)",
+    "posten-h2-min": "1.29",
+    "posten-h2-max": "1.25",
+    "bring-h1-display": "clamp(3.5rem,calc(3.5rem + (79.92 - 56) * ((100vw - 300px) / (1200 - 300))),4.995rem)",
+    "bring-h1-display-min": "1.40",
+    "bring-h1-display-max": "1.11",
+    "bring-h1": "clamp(2.5rem,calc(2.5rem + (56.16 - 40) * ((100vw - 300px) / (1200 - 300))),3.51rem)",
+    "bring-h1-min": "1.25",
+    "bring-h1-max": "1.17",
+    "bring-h2": "clamp(2.2575rem,calc(2.2575rem + (40 - 36.12) * ((100vw - 300px) / (1200 - 300))),2.5rem)",
+    "bring-h2-min": "1.29",
+    "bring-h2-max": "1.25",
+    "h3": "clamp(1.7463rem,calc(1.7463rem + (31.92 - 27.9408) * ((100vw - 300px) / (1200 - 300))),1.995rem)",
+    "h3-min": "1.27",
+    "h3-max": "1.33",
+    "h3-title": "clamp(1.7463rem,calc(1.7463rem + (31.92 - 27.9408) * ((100vw - 300px) / (1200 - 300))),1.995rem)",
+    "h3-title-min": "1.27",
+    "h3-title-max": "1.33",
+    "body": "clamp(1.62rem,calc(1.62rem + (28 - 25.92) * ((100vw - 300px) / (1200 - 300))),1.75rem)",
+    "body-min": "1.44",
+    "body-max": "1.40",
+    "body-title": "clamp(1.62rem,calc(1.62rem + (28 - 25.92) * ((100vw - 300px) / (1200 - 300))),1.75rem)",
+    "body-title-min": "1.44",
+    "body-title-max": "1.40",
+    "body-small": "clamp(1.5rem,calc(1.5rem + (25.92 - 24) * ((100vw - 300px) / (1200 - 300))),1.62rem)",
+    "body-small-min": "1.5",
+    "body-small-max": "1.44",
+    "body-small-title": "clamp(1.5rem,calc(1.5rem + (25.92 - 24) * ((100vw - 300px) / (1200 - 300))),1.62rem)",
+    "body-small-title-min": "1.5",
+    "body-small-title-max": "1.44",
+    "technical": "clamp(1.3738rem,calc(1.3738rem + (24 - 21.9808) * ((100vw - 300px) / (1200 - 300))),1.5rem)",
+    "technical-min": "1.57",
+    "technical-max": "1.5",
+    "technical-title": "clamp(1.3738rem,calc(1.3738rem + (24 - 21.9808) * ((100vw - 300px) / (1200 - 300))),1.5rem)",
+    "technical-title-min": "1.57",
+    "technical-title-max": "1.5",
+    "caption": "1.38",
+    "caption-title": "1.38"
   },
   "font-weight": {
     "$type": "number",
@@ -166,20 +166,20 @@
     "xlarge": "1200px"
   },
   "spacing": {
-    "2": "2px",
-    "4": "4px",
-    "8": "8px",
-    "12": "12px",
-    "16": "16px",
-    "20": "20px",
-    "24": "24px",
-    "32": "32px",
-    "40": "40px",
-    "48": "48px",
-    "64": "64px",
-    "80": "80px",
-    "120": "120px",
-    "160": "160px",
+    "2": "0.125rem",
+    "4": "0.25rem",
+    "8": "0.5rem",
+    "12": "0.75rem",
+    "16": "1rem",
+    "20": "1.25rem",
+    "24": "1.5rem",
+    "32": "2rem",
+    "40": "2.5rem",
+    "48": "3rem",
+    "64": "4rem",
+    "80": "5rem",
+    "120": "7.5rem",
+    "160": "10rem",
     "$type": "dimension"
   },
   "navbar-height": "112px",
@@ -215,12 +215,12 @@
         "sans-serif"
       ],
       "fontSize": [
-        "40px",
-        "72px"
+        "2.5rem",
+        "4.5rem"
       ],
       "lineHeight": [
-        "56px",
-        "80px"
+        "1.4",
+        "1.11"
       ],
       "fontWeight": 700,
       "letterSpacing": "0"
@@ -232,12 +232,12 @@
         "sans-serif"
       ],
       "fontSize": [
-        "32px",
-        "48px"
+        "2rem",
+        "3rem"
       ],
       "lineHeight": [
-        "40px",
-        "56px"
+        "1.25",
+        "1.17"
       ],
       "fontWeight": 700,
       "letterSpacing": "0"
@@ -249,12 +249,12 @@
         "sans-serif"
       ],
       "fontSize": [
-        "28px",
-        "32px"
+        "1.75rem",
+        "2rem"
       ],
       "lineHeight": [
-        "36px",
-        "40px"
+        "1.29",
+        "1.25"
       ],
       "fontWeight": 700,
       "letterSpacing": "0"
@@ -266,12 +266,12 @@
         "sans-serif"
       ],
       "fontSize": [
-        "40px",
-        "72px"
+        "2.5rem",
+        "4.5rem"
       ],
       "lineHeight": [
-        "56px",
-        "80px"
+        "1.40",
+        "1.11"
       ],
       "fontWeight": 500,
       "letterSpacing": "0"
@@ -283,12 +283,12 @@
         "sans-serif"
       ],
       "fontSize": [
-        "32px",
-        "48px"
+        "2rem",
+        "3rem"
       ],
       "lineHeight": [
-        "40px",
-        "56px"
+        "1.25",
+        "1.17"
       ],
       "fontWeight": 500,
       "letterSpacing": "0"
@@ -300,12 +300,12 @@
         "sans-serif"
       ],
       "fontSize": [
-        "28px",
-        "32px"
+        "1.75rem",
+        "2rem"
       ],
       "lineHeight": [
-        "36px",
-        "40px"
+        "1.29",
+        "1.25"
       ],
       "fontWeight": 500,
       "letterSpacing": "0"
@@ -317,12 +317,12 @@
         "sans-serif"
       ],
       "fontSize": [
-        "22px",
-        "24px"
+        "1.375rem",
+        "1.5rem"
       ],
       "lineHeight": [
-        "28px",
-        "32px"
+        "1.27",
+        "1.33"
       ],
       "fontWeight": 400,
       "letterSpacing": "0"
@@ -334,12 +334,12 @@
         "sans-serif"
       ],
       "fontSize": [
-        "22px",
-        "24px"
+        "1.375rem",
+        "1.5rem"
       ],
       "lineHeight": [
-        "28px",
-        "32px"
+        "1.27",
+        "1.33"
       ],
       "fontWeight": 500,
       "letterSpacing": "0"
@@ -351,12 +351,12 @@
         "sans-serif"
       ],
       "fontSize": [
-        "18px",
-        "20px"
+        "1.125rem",
+        "1.25rem"
       ],
       "lineHeight": [
-        "26px",
-        "28px"
+        "1.44",
+        "1.40"
       ],
       "fontWeight": 400,
       "letterSpacing": "0"
@@ -368,12 +368,12 @@
         "sans-serif"
       ],
       "fontSize": [
-        "18px",
-        "20px"
+        "1.125rem",
+        "1.25rem"
       ],
       "lineHeight": [
-        "26px",
-        "28px"
+        "1.44",
+        "1.40"
       ],
       "fontWeight": 500,
       "letterSpacing": "0"
@@ -385,12 +385,12 @@
         "sans-serif"
       ],
       "fontSize": [
-        "16px",
-        "18px"
+        "1rem",
+        "1.125rem"
       ],
       "lineHeight": [
-        "24px",
-        "26px"
+        "1.5",
+        "1.44"
       ],
       "fontWeight": 400,
       "letterSpacing": "0"
@@ -402,12 +402,12 @@
         "sans-serif"
       ],
       "fontSize": [
-        "16px",
-        "18px"
+        "1rem",
+        "1.125rem"
       ],
       "lineHeight": [
-        "24px",
-        "26px"
+        "1.5",
+        "1.44"
       ],
       "fontWeight": 500,
       "letterSpacing": "0"
@@ -419,12 +419,12 @@
         "sans-serif"
       ],
       "fontSize": [
-        "14px",
-        "16px"
+        "0.875rem",
+        "1rem"
       ],
       "lineHeight": [
-        "22px",
-        "24px"
+        "1.57",
+        "1.5"
       ],
       "fontWeight": 400,
       "letterSpacing": "0"
@@ -436,12 +436,12 @@
         "sans-serif"
       ],
       "fontSize": [
-        "14px",
-        "16px"
+        "0.875rem",
+        "1rem"
       ],
       "lineHeight": [
-        "22px",
-        "24px"
+        "1.57",
+        "1.5"
       ],
       "fontWeight": 500,
       "letterSpacing": "0"
@@ -452,8 +452,8 @@
         "Arial",
         "sans-serif"
       ],
-      "fontSize": "13px",
-      "lineHeight": "18px",
+      "fontSize": "0.8125rem",
+      "lineHeight": "1.38",
       "fontWeight": 400,
       "letterSpacing": "0"
     },
@@ -463,8 +463,8 @@
         "Arial",
         "sans-serif"
       ],
-      "fontSize": "13px",
-      "lineHeight": "18px",
+      "fontSize": "0.8125rem",
+      "lineHeight": "1.38",
       "fontWeight": 500,
       "letterSpacing": "0"
     }

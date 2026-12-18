@@ -111,6 +111,7 @@
   .hds-footer__logo {
     display: block;
     background-image: var(--_hds-logo-primary);
+    background-size: 100% 100%;
     width: var(--_hds-logo-primary-width);
     height: var(--_hds-logo-primary-height);
   }
