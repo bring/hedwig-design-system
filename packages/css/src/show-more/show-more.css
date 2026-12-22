@@ -51,7 +51,7 @@
    */
   &.hds-show-more--show-less {
     .hds-show-more__icon {
-      background-image: var(--_hds-icons-cheveron-down-dark);
+      mask-image: var(--_hds-icons-cheveron-down);
     }
 
     &[data-state="expanded"] .hds-show-more__icon {
