@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@postenbring/hedwig-css':
-        specifier: 3.0.6
-        version: 3.0.6
+        specifier: 5.0.0
+        version: 5.0.0
       '@postenbring/hedwig-react':
         specifier: 3.0.6
         version: 3.0.6(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
@@ -814,6 +814,9 @@ packages:
   '@postenbring/hedwig-css@3.0.6':
     resolution: {integrity: sha512-dOzn+/VcIRS1fK8noTN+2Za1bTDfLgoE4qlI/7g79MAihemwXvwf3K48d5iNxv+aUeBX5VhULZC9tJBUurpidA==}
 
+  '@postenbring/hedwig-css@5.0.0':
+    resolution: {integrity: sha512-6V48M0W8qtZ0Ki2/uWDP53vu1w4Vz9DWU655PP0Qt9D4fn+IOqj/bc0qwWfy/lTPEeWvEvdBCYmCKLR99G1caQ==}
+
   '@postenbring/hedwig-react@3.0.6':
     resolution: {integrity: sha512-oJ8Fy9AWjO+9rvzsBQgOGeOpe+v7Ukn4IspPrjAlTvjzey5CLUfYH2/iNqKaG6rs3jaFJDfVhcPF6pE1NxKpfg==}
     peerDependencies:
@@ -824,6 +827,9 @@ packages:
 
   '@postenbring/hedwig-tokens@1.3.1':
     resolution: {integrity: sha512-26UprPkaLEkOmyQNN2A4+sQ9Js0b0JtUZUCAUHpFYMPc9dg5IzKcqFVktUmc1VgZm9WOCM20h5nUdX/HFlqQsg==}
+
+  '@postenbring/hedwig-tokens@4.0.0':
+    resolution: {integrity: sha512-rkoCazcdk5DcqcHEzHVTJ2AcMnhA+xq96HIJsvs8cgt2nGwz35g2cuGaC5XlVJwjUmGOFFeSo7jeU5+Zmi/AJQ==}
 
   '@radix-ui/primitive@1.1.2':
     resolution: {integrity: sha512-XnbHrrprsNqZKQhStrSwgRUQzoCI1glLzdw79xiZPoofhGICeZRSQ3dIxAKH1gb3OHfNf4d6f+vAv3kil2eggA==}
@@ -5271,6 +5277,11 @@ snapshots:
       '@postenbring/hedwig-tokens': 1.3.1
       clsx: 2.1.1
 
+  '@postenbring/hedwig-css@5.0.0':
+    dependencies:
+      '@postenbring/hedwig-tokens': 4.0.0
+      clsx: 2.1.1
+
   '@postenbring/hedwig-react@3.0.6(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@postenbring/hedwig-css': 3.0.6
@@ -5282,6 +5293,8 @@ snapshots:
       react-dom: 18.3.1(react@18.3.1)
 
   '@postenbring/hedwig-tokens@1.3.1': {}
+
+  '@postenbring/hedwig-tokens@4.0.0': {}
 
   '@radix-ui/primitive@1.1.2': {}
 
